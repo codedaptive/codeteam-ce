@@ -35,7 +35,7 @@ merged, rechecked and validated, then promoted only when it is proven.
 - Why is it a Gamma release? Because this is completely working version that can people can
 use and build from.... but it requires a lot of disk space for big projects. A single machine can
 handle 40-60 parallel worktrees from a mono repo but will be contrained by disk more than compute.
-- The next release will be CodeTeam-JJ which will fold in Jujutsu for massive disk savings.
+- The followup release [CodeTeam-JJ](https://github.com/codedaptive/codeteam-jj) folds in Jujutsu for disk savings.
 - This release will stand as it is for pure GIT for multi machine and network storage users.
 - CodeTeam-JJ will also be release the same way but seperate. 
 - CTJJ will allow about 30 software factories to run on a single high end Mac Laptop without a problem; your agents will be able 
